@@ -25,7 +25,7 @@ Setting up software on the cluster:
    -i $DICOM_SOURCE_DIR \
    -o $DICOM_OUTPUT_DIR
    ```
-5. Create a job submission script to submit this job on the cluster after setting needed path directories
+5. Create a job submission script to run on the cluster after setting needed path directories
    ```
    !#/bin/bash
    #SBATCH -J edit_dicom
@@ -36,6 +36,11 @@ Setting up software on the cluster:
    export DICOM_SOURCE_DIR=""
    export DICOM_OUTPUT_DIR=""
 
-   sbatch $HOME/edit_dicom
+   echo Editing DICOM files with $1 as input
+
    exit 0
+   ```
+6. Submit job to the cluster with the command:
+   ```
+   sbatch $HOME/edit_dicom
    ```
