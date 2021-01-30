@@ -1,7 +1,7 @@
 Welcome to the fMRI_Analysis wiki!
 
 Table of Contents:
-1. Anonymizing DICOM file headers
+1. [Anonymizing DICOM file headers](https://github.com/KokilaP/fMRI_Analysis/wiki/Anonymizing-DICOM-headers)
 2. Defacing DICOM files
 3. Converting subject data directory to BIDS format
 4. Preprocessing on fMRIPREP
