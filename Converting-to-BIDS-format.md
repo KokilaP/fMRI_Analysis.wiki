@@ -31,4 +31,4 @@ Prepping for BIDS conversion:
    ```
    export DCM2NIIX="$PATH:$HOME/dcm2niix/build/bin"
    ```
-   Save and exit with ```:wq```
+   Save and exit with ```Esc``` then ```:wq```
