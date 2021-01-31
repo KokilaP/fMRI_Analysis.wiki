@@ -38,4 +38,6 @@ dcm2bids python package ( [https://pypi.org/project/dcm2bids/](https://pypi.org/
    mkdir $BIDS_DIR
 2. Build a BIDS format scaffold with output as the BIDS directory (Note: make sure the python virtual environment is already active)
    dcm2bids_scaffold -o $BIDS_DIR
-3. Create a JSON config file in the ```$BIDS_DIR/code``` directory to extract and organize the needed files. Refer to [Setting Up Your Configuration File](https://andysbrainbook.readthedocs.io/en/latest/OpenScience/OS/BIDS_Overview.html#setting-up-your-configuration-file) for more information and see a sample config file on this repo ```BIDS_format/bids_config```)
+3. Create a JSON config file in the ```$BIDS_DIR/code``` directory to extract and organize the needed files. 
+   Refer to [Setting Up Your Configuration File](https://andysbrainbook.readthedocs.io/en/latest/OpenScience/OS/BIDS_Overview.html#setting-up-your-configuration-file) for more information. 
+   For a sample config file, see ```BIDS_format/bids_config``` on this repo.
