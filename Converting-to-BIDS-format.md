@@ -9,15 +9,15 @@ Prepping for BIDS conversion:
 1. Rename subject folders to a pattern like ```sub-01``` while session data for each subject can be ```ses-1```. For more information on BIDS specifications go here: [The Brain Imaging Data Structure](https://bids-specification.readthedocs.io/en/latest/index.html) 
 
 2. Setup a Python environment on the cluster and install dcm2bids
-   1. Create a Python environment
+   i. Create a Python environment
       ```
       virtualenv <environment name> --python=3.6
       ```
-   2. Activate the new environment
+   ii. Activate the new environment
       ```
       source <environment name>/bin/activate
       ```
-   3. Install dcm2bids
+   iii. Install dcm2bids
       ```
       pip install dcm2bids
       ```
@@ -31,4 +31,4 @@ Prepping for BIDS conversion:
    ```
    export DCM2NIIX="$PATH:$HOME/dcm2niix/build/bin"
    ```
-   Leave edit move with ```Esc```. Then save and exit with ```:wq```
+   Leave edit mode with ```Esc```. Then save and exit with ```:wq```
