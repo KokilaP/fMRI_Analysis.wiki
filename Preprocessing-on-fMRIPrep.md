@@ -2,7 +2,9 @@
 Going through how to run FMRIPREP scripts on a singularity
 
 ## Setting up FREESURFER
-fMRIPrep needs image registration templates available on the FREESURFER tool. To use the tool, download the certificate to a directory on the cluster or sphere. Access the license here: [The FreeSurfer license](https://fmriprep.org/en/stable/usage.html?highlight=freesurfer%20certificate#the-freesurfer-license)
+fMRIPrep needs image registration templates available on the FREESURFER tool. 
+1. Create a ```derivatives``` directory in ```$BIDS_DIR```. Freesurfer will be downloaded to this ```derivatives``` folder when the fMRIPrep script is run. 
+2. Download the FREESURFER certificate to a directory on the cluster or sphere. Access the license here: [The FreeSurfer license](https://fmriprep.org/en/stable/usage.html?highlight=freesurfer%20certificate#the-freesurfer-license)
 
 ## Setting up scripts
 1. Create a bash script to run FMRIPREP commands. Refer to the sample script ```fmriprepBatch``` and edit options as necessary with <a href="https://fmriprep.org/en/stable/usage.html#command-line-arguments"> fMRIPrep command line arguments </a>
