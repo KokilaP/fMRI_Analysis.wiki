@@ -3,7 +3,7 @@ To run first or higher level analysis on fMRI data using FEAT. Refer to this tut
 
 ## Create non-task related confounds
 1. If using the sample matlab script ```create_confounds.m```, download [jsonlab-2.0](https://github.com/fangq/jsonlab/tree/v2.0) to allow MATLAB to read json files.
-2. Create an sbatch script, ```runmatlabjob ``` to run a matlab job
+2. Create an sbatch script, ```runmatlabjob ``` as shown below:
 ```
 #!/bin/bash
 echo Starting matlab using $1 as input
