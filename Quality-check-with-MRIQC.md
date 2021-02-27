@@ -1,5 +1,5 @@
 ## Purpose
-To ensure fMRIPrep preprocessing completed successfully. Check here for more details about the tool: [MRIQC: Advancing the automatic prediction of image quality in MRI from unseen sites](https://doi.org/10.1371/journal.pone.0184661)
+To ensure quality of fMRI data through visual and quantitative checks. Refer to here for more details about the tool: [MRIQC: Advancing the automatic prediction of image quality in MRI from unseen sites](https://doi.org/10.1371/journal.pone.0184661)
 
 ## Preparing scripts
 1. Create a bash script to run FMRIPREP commands. Refer to the sample script ```mriqcBatch``` and edit options as necessary with [MRIQC command line arguments](https://mriqc.readthedocs.io/en/stable/running.html#command-line-interface)
