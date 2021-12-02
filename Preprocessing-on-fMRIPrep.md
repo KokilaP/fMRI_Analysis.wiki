@@ -19,7 +19,7 @@ export SCRIPT_DIR=<path to directory with fmriprepBatch.sh>
 export FS_LICENSE_DIR=<path to directory with freesurfer license>
 export FMRIPREPIMAGE="/sscf/ssrde-storage/images/fmriprep-20.1.1.simg"
 export SNG_EXEC="$PATH:/sscf/ssrde-storage/apps/singularity/bin"
-export MAIN_DIR="$PATH:$HOME"
+export MAIN_DIR=<path to home eg. /home/AD/username>
 export RUNFSRECONALL=true
 export USETEMPLATEFLOW=true
 
