@@ -13,3 +13,4 @@ exit 0
 3. Edit paths in the ```SET PARAMETERS``` section of ```create_confounds.m``` and run it on the cluster with the command: ```sbatch $SCRIPT_DIR/runmatlabjob create_confounds.m```
 
 ## Setting up scripts for first level analysis
+[Work in Progress...]
