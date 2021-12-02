@@ -14,7 +14,8 @@ Note: edit path for the freesurfer license directory, $FS_LICENSE_DIR.
 ```
 #!/bin/bash
 
-export BIDS_DIR=$BIDS_DIR
+export BIDS_DIR=<path to BIDS directory>
+export SCRIPT_DIR=<path to directory with fmriprepBatch.sh>
 export FS_LICENSE_DIR=<path to directory with freesurfer license>
 export FMRIPREPIMAGE="/sscf/ssrde-storage/images/fmriprep-20.1.1.simg"
 export SNG_EXEC="$PATH:/sscf/ssrde-storage/apps/singularity/bin"
