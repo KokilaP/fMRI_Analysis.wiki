@@ -10,7 +10,7 @@ fMRIPrep needs image registration templates available on the FREESURFER tool.
 1. Create a bash script to run FMRIPREP commands. Refer to the sample script ```fmriprepBatch``` and edit options as necessary with <a href="https://fmriprep.org/en/stable/usage.html#command-line-arguments"> fMRIPrep command line arguments </a>
 
 2. Create a job submission script with all the necessary paths specified. See below for sample script to run fmriprep for 10 subjects.
-Note: edit path for the freesurfer license directory, $FS_LICENSE_DIR.
+Note: edit paths with <>.
 ```
 #!/bin/bash
 
@@ -20,6 +20,7 @@ export FS_LICENSE_DIR=<path to directory with freesurfer license>
 export FMRIPREPIMAGE="/sscf/ssrde-storage/images/fmriprep-20.1.1.simg"
 export SNG_EXEC="$PATH:/sscf/ssrde-storage/apps/singularity/bin"
 export MAIN_DIR=<path to home eg. /home/AD/username>
+export TEMP_DIR=<path to directory for storing temporary files eg. $SCRIPT_DIR/temp/>
 export RUNFSRECONALL=true
 export USETEMPLATEFLOW=true
 
